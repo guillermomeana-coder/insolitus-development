@@ -85,8 +85,8 @@
       "message": "Mensaje",
       "send": "Enviar",
       "sending": "Enviando...",
-      "phone": "Tel�fono",
-      "country": "Pa�s"
+      "phone": "Teléfono",
+      "country": "País"
     },
     "success": "¡Mensaje enviado con éxito! Nos pondremos en contacto pronto.",
     "error": "Error al enviar el mensaje. Por favor intenta de nuevo."
